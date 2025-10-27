@@ -1,0 +1,13 @@
+server:
+  port: 2222  # Gateway will run on this port
+
+spring:
+  application:
+    name: cloud-api-gateway  # Logical name for the gateway service
+
+  cloud:
+    gateway:
+      discovery.locator:
+          enabled:   # Enables dynamic routing via service registry (e.g., Eureka)
+          lowerCaseServiceId: true  # Ensures service IDs are lowercase
+      routes:
